@@ -312,3 +312,33 @@ define('_MD_AM_TWOFACTORMODE', 'אימות דו-שלבי');
 define('_MD_AM_TWOFACTORMODEDSC', 'כבוי משהה כל אתגר של גורם שני תוך שמירה על ההרשמה של כל חבר. אופציונלי מאפשר לחברים להירשם לאפליקציית אימות או קודים בדוא"ל, ומאתגר חברים שכבר נרשמו.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'כבוי (מושהה)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'אופציונלי');
+
+// ---- scaffolded for [hebrew] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'עורכים');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'לחצני סרגל הכלים של SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'הלחצנים המוצגים בסרגל הכלים של SCEditor. הם שומרים על הסדר והקיבוץ הרגילים שלהם; בטל את הבחירה בלחצן כדי להסתיר אותו. לחצן ה-mp3 מופיע רק כשההרחבה mp3 מופעלת בקובץ config.php של textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'תוספים של SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'תוספים אופציונליים של SCEditor לטעינה: autosave (משחזר טקסט שלא נשלח), autoyoutube (הופך קישורי YouTube שהודבקו לסרטונים), plaintext (הדבקה כטקסט רגיל), undo (היסטוריית ביטול/ביצוע חוזר).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'להפעיל סמלי הבעה ב-SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'מציג את לחצן סמלי ההבעה והופך קודי סמיילי לתמונות בזמן ההקלדה. הסמיילים לקוחים מ-מערכת > סמיילים.');
+define('_MD_AM_SCEDITOR_RESIZE', 'לאפשר שינוי גודל של SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'מאפשר למשתמשים לגרור את הקצה התחתון כדי לשנות את גודל העורך.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'להגדיל את SCEditor יחד עם התוכן?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'מגדיל את גובה העורך אוטומטית ככל שהטקסט גדל.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'להפעיל בדיקת איות ב-SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'משתמש בבודק האיות של הדפדפן בזמן ההקלדה.');
+define('_MD_AM_SCEDITOR_WIDTH', 'רוחב SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'רוחב ברירת מחדל, למשל 100% או 600px. מודול שמגדיר רוחב משלו שומר עליו.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'גובה SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'גובה ברירת מחדל, למשל 400px. מודול שמגדיר גובה משלו שומר עליו.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'קטגוריית הנחת תמונות ב-SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'המזהה (ID) של קטגוריית התמונות שמקבלת תמונות שנגררו או הודבקו לעורך (ראה מערכת > תמונות). 0 מכבה זאת. רק משתמשים מחוברים שמותר להם להעלות לקטגוריה זו יכולים להניח תמונות.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— ברירת המחדל של האתר —');

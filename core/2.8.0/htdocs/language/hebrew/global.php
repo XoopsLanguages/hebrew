@@ -277,3 +277,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', '1');
 }
+
+// ---- scaffolded for [hebrew] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'הצג סיסמה');
+define('_HIDE_PASSWORD', 'הסתר סיסמה');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'החשבון לא נשמר: לא ניתן היה לקרוא את הרמה הנוכחית שלו. נא לנסות שוב.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'החשבון לא הופעל: לא ניתן היה לשכוח את המכשירים הזכורים שלו. נא לנסות שוב.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'החשבון לא נשמר: הרמה שלו שונתה בינתיים על ידי מישהו אחר. נא לטעון מחדש את החשבון ולנסות שוב.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'לא ניתן היה לשמור את החשבון.');

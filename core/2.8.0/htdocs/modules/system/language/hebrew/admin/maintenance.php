@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'בדוק טבלאות');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'נתח טבלאות');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'רשומות');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'בצע אופטימיזציה לטבלאות');
+
+// ---- scaffolded for [hebrew] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'לא ניתן היה ליצור או להגן על תיקיית הגיבוי, ולכן לא נכתב גיבוי.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'הגיבוי נכתב, אך לא ניתן היה להגביל את ההרשאות שלו לבעלים בלבד (0600). בדוק את הקובץ לפני שתשאיר אותו בשרת.');

@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'לחץ כאן לצפייה בתיבת הדואר ש�
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'ערוך בלוק זה');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'עריכת בלוקים');
+define('THEME_TOOLBAR_SETTINGS', 'הגדרות');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'תצורת מערכת');
+define('THEME_TOOLBAR_PREFERENCES', 'העדפות');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'מודול מערכת');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'הגדרות כלליות');
+define('THEME_TOOLBAR_MENUS', 'תפריטים');
+define('THEME_TOOLBAR_LANGUAGES', 'שפות');
+define('THEME_TOOLBAR_TOOLS', 'כלים');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'אפשרויות מערכת');
+define('THEME_TOOLBAR_MODULES', 'מודולים');
+define('THEME_TOOLBAR_BLOCKS', 'בלוקים');
+define('THEME_TOOLBAR_TEMPLATES', 'תבניות');
+define('THEME_TOOLBAR_MAINTENANCE', 'תחזוקה');
+define('THEME_TOOLBAR_DEBUGMODE', 'מצב ניפוי שגיאות');
+define('THEME_TOOLBAR_THIS_MODULE', 'מודול זה');
+define('THEME_TOOLBAR_USER_TOOLS', 'משתמש');
+define('THEME_TOOLBAR_USERS', 'משתמשים');
+define('THEME_TOOLBAR_GROUPS', 'קבוצות');
+define('THEME_TOOLBAR_RANKS', 'דרגות');
+define('THEME_TOOLBAR_FIND', 'חיפוש');
+define('THEME_TOOLBAR_MAIL', 'דואר');
+define('THEME_TOOLBAR_COMMENTS', 'תגובות');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'תמונה');
+define('THEME_TOOLBAR_IMAGES', 'תמונות');
+define('THEME_TOOLBAR_AVATARS', 'תמונות פרופיל');
+define('THEME_TOOLBAR_SMILIES', 'סמיילים');
+define('THEME_TOOLBAR_BANNERS', 'באנרים');

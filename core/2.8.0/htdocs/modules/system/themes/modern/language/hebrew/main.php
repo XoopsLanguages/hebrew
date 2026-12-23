@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'קישורים');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'פריטים');
+
+// ---- scaffolded for [hebrew] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'אין התראת אבטחה שפורסמה ושחלה על גרסה מותקנת (נבדק באמצעות Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'בדיקת ההתראות אינה זמינה.');

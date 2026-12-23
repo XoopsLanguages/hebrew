@@ -37,3 +37,6 @@ define('_CONTINUE', 'המשך');
 define('XOOPS_ERROR_ENCOUNTERED', 'שגיאה');
 define('XOOPS_ERROR_SEE_BELOW', 'ראה להלן הודעות.');
 define('_FILE_ACCESS_ERROR', 'לא ניתן לגשת לקובץ %s');
+
+// ---- scaffolded for [hebrew] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'הצג/הסתר ניווט');

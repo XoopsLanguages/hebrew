@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'הודעה פרטית');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'הפעל מערכת תפריטים');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'אפשר את מערכת ניהול התפריטים המובנית לניווט באתר');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'הפעלת ניהול שפות');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'נהלו את רישום השפות, חבילות השפה, בדיקות התקינות ודריסות התרגום של האתר.');
 define('_MI_SYSTEM_BNAME14', 'מחליף שפה');

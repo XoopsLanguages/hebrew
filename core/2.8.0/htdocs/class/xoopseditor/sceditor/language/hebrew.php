@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'רוחב:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'גובה:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'קישור wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'דף wiki:');
+
+// ---- scaffolded for [hebrew] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'אודיו MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'כתובת URL של MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'לא ניתן היה להעלות את התמונה:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'התמונה גדולה ממה שקטגוריית תמונות זו מאפשרת.');

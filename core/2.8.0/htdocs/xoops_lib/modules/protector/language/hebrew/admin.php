@@ -11,7 +11,7 @@ define('_AM_TH_סוכן', 'AGENT');
 define('_AM_TH_TYPE', 'סוג');
 define('_AM_TH_DESCRIPTION', 'תיאור');
 define('_AM_TH_BADIPS','IPs גרוע<br><br><span style="font-weight:normal;">כתוב כל IP שורה<br>ריק פירושו שכל כתובות ה-IP מותרות</span>');
-define('_AM_TH_GROUP1IPS','כתובות IP מותרות לקבוצה=1<br><br><span style="font-weight:normal;">כתוב כל IP שורה.<br>192.168. פירושו 192.168.*<br>ריק פירושו שכל כתובות ה-IP מותרות</span>');
+define('_AM_TH_GROUP1IPS','כתובות IP מותרות לקבוצה=1<br><br><span style="font-weight:normal;">הזן כתובת אחת או קידומת אחת בכל שורה. קידומות מסתיימות בנקודה או בנקודתיים (192.168. או 2001:db8:).<br>כלול את כתובת ה-IP הנוכחית שלך או השאר ריק כדי לאפשר את כל כתובות ה-IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'יומן קומפקטי');
 define('_AM_BUTTON_COMPACTLOG', 'דחוס!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'רשומות משוכפלות (IP, סוג) יוסרו');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'השעה האחרונה');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [hebrew] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'אף אחת מהרשימות לא נשמרה. הזן כתובות או קידומות תקינות של קבוצה 1 הכוללות את כתובת ה-IP הנוכחית שלך, או השאר את השדה ריק כדי לאפשר את כל כתובות ה-IP.');

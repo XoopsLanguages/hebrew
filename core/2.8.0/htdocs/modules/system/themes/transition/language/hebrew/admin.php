@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'אם אתה זקוק לעזרה ומידע נוס
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'חבילות Composer');
+
+// ---- scaffolded for [hebrew] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'עורכים');
+define('_OXYGEN_DARK_MODE', 'מצב כהה');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'אין התראת אבטחה שפורסמה ושחלה על גרסה מותקנת (נבדק באמצעות Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'בדיקת ההתראות אינה זמינה.');

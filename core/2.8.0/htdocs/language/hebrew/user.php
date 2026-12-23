@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', 'אורך מקסימלי: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'האם אתה בטוח שברצונך להתנתק?');
 
+
+// ---- scaffolded for [hebrew] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'הסיסמה מכילה תו שאי אפשר להשתמש בו.');
+define('_US_PWDTOOLONG', 'הסיסמה ארוכה מהאורך המרבי.');
+define('_US_FORGETDEVICES', 'שכח מכשירים זכורים');
+define('_US_FORGETDEVICES_CONFIRM', 'להפסיק את ההתחברות האוטומטית בכל מכשיר שזוכר את החשבון הזה? כל אחד מהם יבקש את הסיסמה שלך בפעם הבאה. הפעלות שכבר פתוחות במכשירים אחרים יישארו פתוחות עד שיסתיימו; כדי לסיים גם אותן, שנה את הסיסמה שלך.');
+define('_US_FORGETDEVICES_DONE', 'המכשירים הזכורים שלך נשכחו. כל אחד מהם יבקש את הסיסמה שלך בפעם הבאה.');
+define('_US_FORGETDEVICES_FAILED', 'לא ניתן היה לשכוח את המכשירים הזכורים שלך. נא לנסות שוב מאוחר יותר.');
+define('_US_REMEMBER_NOT_CLEARED', 'לא ניתן היה לנקות בשרת התחברות זכורה במכשיר זה. הבעלים שלה יכול לעצור אותה באמצעות ״שכח מכשירים זכורים״ בהגדרות החשבון שלו.');
+define('_US_LOGOUT_UNCONFIRMED', 'המכשיר הזה מנותק, אך האתר לא הצליח לאשר שההתחברות הזכורה שלו בוטלה. אם אתה חושב שהעוגייה הועתקה, השתמש ב״שכח מכשירים זכורים״ או שנה את הסיסמה שלך.');
+define('_US_REMEMBER_NOT_SAVED', 'התחברת, אך לא ניתן היה לזכור את המכשיר הזה. בפעם הבאה תתבקש להזין את הסיסמה שלך.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'מנהלי אתרים');
+define('_US_GROUP_USERS', 'משתמשים רשומים');
+define('_US_GROUP_ANONYMOUS', 'משתמשים אנונימיים');
+define('_US_LANGUAGE', 'שפה');
+define('_US_LANGUAGE_DESC', 'בחר את השפה שתשמש לחשבונך.');

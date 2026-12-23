@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "חסום 'תוכן ממתין' 
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'גובה הבלוק (שורות)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'שפה');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'תצוגת שפה');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'רשת דגלים');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'דגלים ושמות מקוריים');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'שמות מקוריים בלבד');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'רשימה נפתחת');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'עמודות (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'רוחב הדגל בפיקסלים (16–48)');

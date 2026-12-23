@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>מצטערים, קבצי Flash (.swf) אינם נ�
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'התנתקת מלוח הפרסומות');
+
+// ---- scaffolded for [hebrew] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'להתנתק מאזור הלקוחות של הבאנרים?');
+define('_BANNERS_LOGGED_OUT', 'התנתקת מאזור הלקוחות של הבאנרים.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'לשלוח את הסטטיסטיקה של באנר %d לכתובת הדוא״ל של חשבונך?');

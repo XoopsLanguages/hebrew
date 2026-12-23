@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'השבת תגובות');
 define('_CM_USER', 'שם');
 define('_CM_EMAIL', 'דוא"ל');
 define('_CM_URL', 'אתר');
+
+// ---- scaffolded for [hebrew] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'לא ניתן היה לשמור את התגובה.');
