@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'אפשר את מערכת ניהול הת
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'הפעלת ניהול שפות');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'נהלו את רישום השפות, חבילות השפה, בדיקות התקינות ודריסות התרגום של האתר.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'התחלה בשפת הדפדפן');
 define('_MI_SYSTEM_BNAME14', 'מחליף שפה');

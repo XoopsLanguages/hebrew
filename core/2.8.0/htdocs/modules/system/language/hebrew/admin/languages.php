@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'דגל (אופציונלי)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'דגל אוטומטי (מבוסס על שפה)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'דגל מוקצה אוטומטית. בחר PNG מקומי מתמונות/דגלים כדי לעקוף אותו, או נקה את שם הקובץ כדי לשחזר את הבחירה האוטומטית.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'דגל מוקצה אוטומטית. בחר דגל אחר מתוך images/flags, או את הדגל האוטומטי כדי לחזור אליו.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'הורדת תוצאות');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'הורד והותקן');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP נשלח לדפדפן (לא מותקן)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d קובצי מקור עודכנו
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'תצוגה מקדימה של קוד');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'סנן לפי שם שפה או קוד');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'נבחר (כולל שורות נסתרות):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'הצג למבקרים חדשים את שפת הדפדפן שלהם, אם היא מופעלת כאן');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'אחרת מבקרים חדשים רואים את שפת ברירת המחדל. בלוק השפה והשפה בפרופיל המשתמש תמיד קודמים.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'נקה את מטמון התרגום');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'רענן תרגומים לאחר עריכות ידניות. מנקה גם את כל מטמון הפלט של Smarty המעובד.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'מטמון פלט תרגום ועיבוד Smarty נוקו.');
